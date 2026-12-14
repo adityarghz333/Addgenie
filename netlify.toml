@@ -1,6 +1,6 @@
 # Plain HTML/CSS/JS site. No build step.
 [build]
-  publish = "public"
+  publish = "."
 
 [[headers]]
   for = "/*"
